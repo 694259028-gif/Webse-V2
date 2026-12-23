@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: skyblue;
+}
+
+header {
+  background: linear-gradient(to right, rgb(233, 89, 113), pink);
+  padding: 30px 0;
+  text-align: center;
+}
+
+header h1 {
+  color: white;
+  font-size: 32px;
+}
+
+header a {
+  color: white;
+}
+
+header p {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.container {
+  max-width: 1000px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 40px 0;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+
+  margin-bottom: 20px;
+
+  border-radius: 10px;
+  box-shadow: 2px 4px 18px rgba(0, 0, 0, 0.479);
+}
+
+pre {
+  background-color: beige;
+  border-left: 4px solid pink;
+
+  margin: 20px 0;
+}
+
+.note {
+  background-color: yellow;
+  color: palevioletred;
+  border-left: 20 px solid pink;
+}
+
+.note::before {
+  content: "I Love HTML";
+}
+
+.tab {
+  padding-left: 40;
+}
+
+.line-space {
+  line-height: 3;
+}
+
+footer {
+  text-align: right;
+}
